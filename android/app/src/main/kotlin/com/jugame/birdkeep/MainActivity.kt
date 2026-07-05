@@ -1,4 +1,4 @@
-package com.example.wingspan_score
+package com.jugame.birdkeep
 
 import io.flutter.embedding.android.FlutterActivity
 
