@@ -9,5 +9,8 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get appTitle => 'Wingspan Score Keeper';
+  String get appTitle => 'Birdkeep';
+
+  @override
+  String get appSubtitle => 'Track your Wingspan games';
 }

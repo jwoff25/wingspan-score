@@ -90,12 +90,12 @@ BEGIN
         BLOCK "040904e4"
         BEGIN
             VALUE "CompanyName", "com.example" "\0"
-            VALUE "FileDescription", "wingspan_score" "\0"
+            VALUE "FileDescription", "Birdkeep" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
             VALUE "InternalName", "wingspan_score" "\0"
             VALUE "LegalCopyright", "Copyright (C) 2024 com.example. All rights reserved." "\0"
             VALUE "OriginalFilename", "wingspan_score.exe" "\0"
-            VALUE "ProductName", "wingspan_score" "\0"
+            VALUE "ProductName", "Birdkeep" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END

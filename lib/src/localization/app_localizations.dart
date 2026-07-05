@@ -97,8 +97,14 @@ abstract class AppLocalizations {
   /// The title of the application
   ///
   /// In en, this message translates to:
-  /// **'Wingspan Score Keeper'**
+  /// **'Birdkeep'**
   String get appTitle;
+
+  /// The subtitle shown on the home screen
+  ///
+  /// In en, this message translates to:
+  /// **'Track your Wingspan games'**
+  String get appSubtitle;
 }
 
 class _AppLocalizationsDelegate

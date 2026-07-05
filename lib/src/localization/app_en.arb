@@ -1,7 +1,11 @@
 {
   "@@locale": "en",
-  "appTitle": "Wingspan Score Keeper",
+  "appTitle": "Birdkeep",
   "@appTitle": {
     "description": "The title of the application"
+  },
+  "appSubtitle": "Track your Wingspan games",
+  "@appSubtitle": {
+    "description": "The subtitle shown on the home screen"
   }
 }

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:wingspan_score/src/localization/app_localizations.dart';
 import 'package:wingspan_score/src/components/app_button.dart';
 import 'package:wingspan_score/src/components/appbar.dart';
 import 'package:wingspan_score/src/screens/game_settings_view.dart';
@@ -14,12 +15,13 @@ class HomeScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
     final colorScheme = theme.colorScheme;
 
     return Scaffold(
       appBar: WingspanAppBar(
-        title: 'Wingspan Score',
+        title: l10n.appTitle,
         leading: const SizedBox.shrink(),
         actions: [
           IconButton(
@@ -46,7 +48,7 @@ class HomeScreen extends StatelessWidget {
               ),
               const SizedBox(height: 16),
               Text(
-                'Wingspan Score',
+                l10n.appTitle,
                 style: theme.textTheme.headlineMedium?.copyWith(
                   fontWeight: FontWeight.w800,
                   color: colorScheme.primary,
@@ -54,7 +56,7 @@ class HomeScreen extends StatelessWidget {
               ),
               const SizedBox(height: 8),
               Text(
-                'Track your games',
+                l10n.appSubtitle,
                 style: theme.textTheme.bodyLarge?.copyWith(
                   color: colorScheme.onSurface.withValues(alpha: 0.6),
                 ),
